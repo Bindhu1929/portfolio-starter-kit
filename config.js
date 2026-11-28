@@ -278,15 +278,49 @@ education: {
      ===================================================================
      Group your skills however makes sense for YOU. Rename the groups,
      add your own. Each group has a "name" and a list of "items". */
-  skills: {
-    intro: "What I bring to the table",
-    groups: [
-      { name: "Strengths", items: ["Communication", "Teamwork", "Problem-solving", "Organisation"] }, // 👉 EDIT
-      { name: "Tools",     items: ["Office suite", "Email & calendars", "Notion", "Canva"] },          // 👉 EDIT
-      { name: "Languages", items: ["English", "Spanish"] },                                            // 👉 EDIT
-      { name: "Interests", items: ["Design", "Writing", "Photography"] },                              // 👉 EDIT
-    ],
-  },
+  
+skills: {
+  intro: "Skills and technologies I'm exploring",
+  groups: [
+    {
+      name: "AI Skills",
+      items: [
+        "Prompt Engineering",
+        "AI Tool Usage",
+        "AI Workflows",
+        "AI-Assisted Productivity"
+      ]
+    },
+    {
+      name: "Technical Skills",
+      items: [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Data Analysis",
+        "Problem Solving"
+      ]
+    },
+    {
+      name: "Project Skills",
+      items: [
+        "Portfolio Development",
+        "Case Study Creation",
+        "Documentation",
+        "Sales Performance Analysis"
+      ]
+    },
+    {
+      name: "Professional Skills",
+      items: [
+        "Communication",
+        "Teamwork",
+        "Critical Thinking",
+        "Continuous Learning"
+      ]
+    },
+  ],
+},
+
 
   /* ===================================================================
      ===== PROJECTS  (your work — the star of the show) ===============
