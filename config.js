@@ -160,39 +160,49 @@ tagline:
   /* ===================================================================
      ===== ABOUT ======================================================
      =================================================================== */
-  about: {
-    intro: "A little about me",                 // the short line under the section title
-    photo: "assets/img/portrait.svg",           // 👉 EDIT — your photo (square works best, ~600×600)
-    photoAlt: "A photo of Alex Doe",            // 👉 EDIT — describe the photo (for screen readers)
-    // Each item in this list becomes a paragraph. Write a few genuine
-    // sentences about yourself. Add or remove paragraphs freely.
-    paragraphs: [
-      "Hi, I'm Alex! I'm a curious person who loves learning new things, working on creative projects, and spending time with good people.",
-      "I care about doing thoughtful work and leaving things a little better than I found them. Away from the desk you'll usually find me reading, outdoors, or planning a small adventure.",
-      "This is my little corner of the internet — thanks for stopping by.",
-    ],
-    interests: ["Learning", "Travel", "Photography", "Music", "Reading", "Volunteering"], // 👉 EDIT — your tag chips
-    // Optional quick facts. Delete a line to hide it, or set quickFacts: [] to hide all.
-    quickFacts: [
-      { label: "Location",  value: "Your City, Country" },  // 👉 EDIT
-      { label: "Pronouns",  value: "they/them" },           // 👉 EDIT (or delete this line)
-      { label: "Languages", value: "English" },             // 👉 EDIT
-      { label: "Email",     value: "hello@example.com" },   // 👉 EDIT
-    ],
-  },
+  
+about: {
+  intro: "A little about me",
+  photo: "assets/img/portrait.svg",
+  photoAlt: "Portfolio illustration of Mulaguru Bindhu Sree",
+
+  paragraphs: [
+    "Hi, I'm Mulaguru Bindhu Sree, a B.Tech student specializing in Artificial Intelligence and Machine Learning at Mohan Babu University, Tirupati.",
+    "I recently completed an AI Fluency internship with FlyRank Corp., where I explored AI tools, prompt engineering, AI workflows, portfolio planning, and practical applications of artificial intelligence.",
+    "I enjoy learning new technologies, exploring creative ideas, and using AI tools to solve problems and improve the way I work."
+  ],
+
+  interests: [
+    "Artificial Intelligence",
+    "Prompt Engineering",
+    "Data Analysis",
+    "Learning New Technologies",
+    "Creative Problem Solving"
+  ],
+
+  quickFacts: [
+    { label: "Location", value: "Tirupati, India" },
+    { label: "Education", value: "B.Tech. AI & ML" },
+    { label: "University", value: "Mohan Babu University" },
+    { label: "Languages", value: "English" }
+  ],
+},
+
 
   /* ===================================================================
      ===== NOW  (what you're up to right now) — safe to delete ========
      ===================================================================
      A friendly "currently" list. icon names: wrench · pen · folder · user */
-  now: {
-    intro: "What I'm up to right now",
-    items: [
-      { icon: "folder", text: "Working on a project I'm genuinely excited about." }, // 👉 EDIT
-      { icon: "pen",    text: "Learning a new skill, a little bit every day." },
-      { icon: "user",   text: "Hoping to meet more people who care about their craft." },
-    ],
-  },
+  
+now: {
+  intro: "What I'm currently working on",
+  items: [
+    { icon: "folder", text: "Building my personal portfolio website." },
+    { icon: "pen", text: "Practising prompt engineering and AI-assisted workflows." },
+    { icon: "wrench", text: "Exploring practical applications of Artificial Intelligence." },
+  ],
+},
+
 
   /* ===================================================================
      ===== HIGHLIGHTS / STATS  ("by the numbers") — safe to delete ====
