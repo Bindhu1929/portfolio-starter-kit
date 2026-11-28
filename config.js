@@ -122,7 +122,7 @@ tagline:
 
     // "Download CV" button → put your real PDF at assets/cv.pdf (keep the name).
     // Not got a CV? Set show: false to hide the button.
-    cv: { show: true, label: "Download CV", file: "assets/cv.pdf" },
+   cv: { show: false, label: "Download CV", file: "assets/cv.pdf" },
 
     // The "At a glance" card on the right. Each row scrolls to a section.
     // icon names: user · briefcase · graduation · wrench · folder · pen · map-pin · mail
