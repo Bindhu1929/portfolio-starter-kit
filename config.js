@@ -328,15 +328,61 @@ skills: {
      ===== PROJECTS  (your work — the star of the show) ===============
      ===================================================================
      
+
 projects: {
   filters: true,
-  intro: "Projects and practical work",
+  intro: "My AI Fluency internship assignments and practical projects",
   items: [
+    {
+      featured: false,
+      title: "AI Workflow Audit and Tool Setup",
+      description:
+        "Explored existing workflows, identified opportunities to use AI tools, and prepared an effective AI-assisted workflow setup.",
+      image: "",
+      tags: ["AI Fluency", "AI Tools", "AI Workflows"],
+      links: [],
+    },
+    {
+      featured: false,
+      title: "Portfolio Sitemap + Toolkit",
+      description:
+        "Planned the structure of my personal portfolio, organized its sections, and identified the tools and resources needed to build it.",
+      image: "",
+      tags: ["Portfolio Planning", "AI Tools", "Organization"],
+      links: [],
+    },
+    {
+      featured: false,
+      title: "What Are You Proving?",
+      description:
+        "Identified the skills, strengths, and professional goals I wanted to demonstrate through my portfolio and project work.",
+      image: "",
+      tags: ["Career Goals", "Self Assessment", "Portfolio"],
+      links: [],
+    },
+    {
+      featured: false,
+      title: "Frame It as Cases: Work That Speaks for Itself",
+      description:
+        "Learned to present project work as meaningful case studies by explaining the problem, the work completed, and the outcomes.",
+      image: "",
+      tags: ["Case Studies", "Documentation", "Presentation"],
+      links: [],
+    },
+    {
+      featured: false,
+      title: "The Prompt Ladder",
+      description:
+        "Practised improving prompts step by step to get clearer, more useful, and better-structured responses from AI tools.",
+      image: "",
+      tags: ["Prompt Engineering", "AI Tools", "Communication"],
+      links: [],
+    },
     {
       featured: true,
       title: "Sales Performance Analysis (January–June)",
       description:
-        "A sales data analysis project studying the monthly sales performance of a small online retail business from January to June. The analysis identified sales trends, compared monthly performance, and highlighted key insights. Sales increased from ₹40,000 in January to ₹52,000 in June, representing 30% growth.",
+        "Analyzed monthly sales data for a small online retail business, identified trends, compared monthly performance, and found an overall sales growth of 30% from January to June.",
       image: "",
       tags: [
         "Data Analysis",
@@ -348,6 +394,7 @@ projects: {
     },
   ],
 },
+
 
 
   /* ===================================================================
