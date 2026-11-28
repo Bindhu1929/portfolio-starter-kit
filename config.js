@@ -454,10 +454,12 @@ footer: {
        bluesky · youtube · codepen · globe (website) · mail (email)
      For "mail", write the address with mailto:  — see below. */
   
+
 social: [
   { icon: "github", label: "GitHub", url: "https://github.com/Bindhu1929" },
 ],
 
+};
 
 /* Make the config available to the page. (Leave this line alone.) */
 window.SITE = SITE;
