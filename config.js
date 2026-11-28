@@ -420,23 +420,16 @@ projects: {
   /* ===================================================================
      ===== CONTACT ====================================================
      =================================================================== */
-  contact: {
-    intro: "Say hello",
-    heading: "Let's connect",                       // 👉 EDIT
-    text: "I'm always happy to chat — about work, ideas, or just to say hi. Drop me a line and I'll get back to you.", // 👉 EDIT
-    email: "hello@example.com",                     // 👉 EDIT — your email address
-    emailButtonLabel: "Send me an email",
-
-    // OPTIONAL contact form (an add-on). It is OFF by default because it
-    // needs a free third-party service to receive messages.
-    // To turn it on:
-    //   1. Make a free form at https://formspree.io  (or use Netlify Forms)
-    //   2. They give you an address like  https://formspree.io/f/abcwxyz
-    //   3. Paste it into formAction below and set form: true
-    // See the README "Turn on the contact form" recipe for details.
-    form: false,                                    // 👉 EDIT — true to show the form
-    formAction: "https://formspree.io/f/your-id",   // 👉 EDIT — your Formspree (or other) endpoint
-  },
+ 
+contact: {
+  intro: "Get in touch",
+  heading: "Let's connect",
+  text: "Thank you for visiting my portfolio. I'm always interested in learning, sharing ideas, and connecting with people who are passionate about technology and Artificial Intelligence.",
+  email: "",
+  emailButtonLabel: "Send me an email",
+  form: false,
+  formAction: "",
+},
 
   /* ===================================================================
      ===== FOOTER =====================================================
