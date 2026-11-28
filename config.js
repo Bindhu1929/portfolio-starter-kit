@@ -232,41 +232,25 @@ now: {
        dates  · any text, e.g. "2022 — Present"
        logo   · OPTIONAL small image path, or "" for none
        bullets· 1–3 short lines about what you did (a list) */
-  experience: {
-    intro: "Where I've spent my time",
-    items: [
-      {
-        title: "Project Coordinator",                 // 👉 EDIT
-        org: "Evergreen Studio",                      // 👉 EDIT
-        dates: "2022 — Present",                      // 👉 EDIT
-        logo: "",
-        bullets: [
-          "Helped plan and run projects from first idea to finished result.",
-          "Brought a calmer, simpler way of working to a busy team.",
-          "Grew the community around what we do.",
-        ],
-      },
-      {
-        title: "Team Member",
-        org: "Northwind Co.",
-        dates: "2020 — 2022",
-        logo: "",
-        bullets: [
-          "Supported the team across a bit of everything.",
-          "Learned to work closely with people in lots of different roles.",
-        ],
-      },
-      {
-        title: "Volunteer",
-        org: "Local Community Group",
-        dates: "2019 — 2020",
-        logo: "",
-        bullets: [
-          "Organised events and lent a hand wherever it was needed.",
-        ],
-      },
-    ],
-  },
+
+experience: {
+  intro: "My internship experience",
+  items: [
+    {
+      title: "AI Fluency Intern",
+      org: "FlyRank Corp. — FlyRank.ai",
+      dates: "July 2026 — November 2026",
+      logo: "",
+      bullets: [
+        "Completed guided assignments focused on AI tools, AI workflows, and prompt engineering.",
+        "Explored portfolio planning, case study development, content creation, and AI-assisted productivity.",
+        "Worked on practical learning activities, including Sales Performance Analysis using monthly sales data.",
+        "Developed skills in problem-solving, documentation, and applying AI tools to practical tasks."
+      ],
+    },
+  ],
+},
+
 
   /* ===================================================================
      ===== EDUCATION  (same timeline pattern, simpler) ================
