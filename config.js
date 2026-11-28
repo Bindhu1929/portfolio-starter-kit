@@ -434,16 +434,16 @@ contact: {
   /* ===================================================================
      ===== FOOTER =====================================================
      =================================================================== */
-  footer: {
-    tagline: "Thanks for stopping by.",     // 👉 EDIT
-    // A small link in the footer — e.g. a friendly nudge to your GitHub
-    // repo so visitors can see the code or give it a ⭐. Set url to "" to hide.
-    repo: {
-      label: "View the code on GitHub",     // 👉 EDIT
-      url: "https://github.com/your-username/your-repo",  // 👉 EDIT — your repo (or "" to hide)
-    },
-    showCredit: true,   // the small "Built with the Starter portfolio template" line — set false to remove
+  
+footer: {
+  tagline: "Thank you for visiting my portfolio. Keep learning and growing!",
+  repo: {
+    label: "View my GitHub repository",
+    url: "https://github.com/Bindhu1929/portfolio-starter-kit",
   },
+  showCredit: false,
+},
+
 
   /* ===================================================================
      ===== SOCIAL LINKS  (used in the hero, contact, and footer) ======
