@@ -86,7 +86,7 @@ const SITE = {
      people will visit (you get it from GitHub Pages — see the README). */
   site: {
     url: "https://christian-y-wu.github.io/portfolio-starter-kit/",   // 👉 EDIT — your live web address
-    title: "Alex Doe — Personal Portfolio",              // 👉 EDIT — shows in the browser tab & Google
+    title: "Mulaguru Bindhu Sree — AI Fluency Portfolio",              // 👉 EDIT — shows in the browser tab & Google
     description:                                          // 👉 EDIT — 1 sentence Google shows under your title
       "Welcome to my personal portfolio — my projects, my story, and how to get in touch.",
     ogImage: "assets/img/og-image.svg",   // 👉 EDIT — the picture shown when your link is shared (1200×630)
@@ -97,7 +97,7 @@ const SITE = {
      ===== NAVBAR  (the bar pinned to the top) ========================
      =================================================================== */
   nav: {
-    brand: "Alex Doe",       // 👉 EDIT — your name or logo text (top-left)
+    brand: "Mulaguru Bindhu Sree",       // 👉 EDIT — your name or logo text (top-left)
     showThemeToggle: true,   // the light/dark switch
     showDotRail: true,       // the little dots on the right that show which section you're in (set false to hide)
     commandPalette: true,    // the quick search (press Ctrl/⌘ + K or "/") — jump anywhere, switch theme, copy email
@@ -110,10 +110,10 @@ const SITE = {
     statusText: "Available for new opportunities",  // 👉 EDIT — e.g. "Based in your city" or "Open to freelance"
     statusOpen: true,                  // true = green dot, false = grey dot
     eyebrow: "Hi, my name is",         // the small line above your name
-    name: "Alex Doe",                  // 👉 EDIT — your full name
-    nameHighlight: "Doe",              // part of your name to underline in the accent colour ("" for none)
-    tagline:                           // 👉 EDIT — one or two sentences about you
-      "Welcome to my corner of the web. I love creating things, learning new skills, and sharing the work I'm proud of. Have a look around.",
+    name: "Mulaguru Bindhu Sree",
+nameHighlight: "Sree",
+tagline:
+  "AI Fluency learner passionate about Artificial Intelligence, prompt engineering, data analysis, and exploring practical AI applications.",
     typewriter: false,                 // OPTIONAL typing animation on the name (off under reduced-motion)
 
     // The two buttons under your tagline. The "href" jumps to a section.
@@ -128,10 +128,10 @@ const SITE = {
     // icon names: user · briefcase · graduation · wrench · folder · pen · map-pin · mail
     glanceTitle: "At a glance",
     glance: [
-      { icon: "map-pin",   label: "Based in",   value: "Your City",   href: "#about" },      // 👉 EDIT
-      { icon: "user",      label: "About",      value: "Who I am",    href: "#about" },      // 👉 EDIT
-      { icon: "briefcase", label: "Experience", value: "My journey",  href: "#experience" }, // 👉 EDIT
-      { icon: "folder",    label: "Projects",   value: "See my work", href: "#projects" },   // 👉 EDIT
+      { icon: "map-pin", label: "Based in", value: "Tirupati, India", href: "#about" },
+{ icon: "user", label: "About", value: "AI Fluency Learner", href: "#about" },
+{ icon: "briefcase", label: "Experience", value: "AI Fluency Internship", href: "#experience" },
+{ icon: "folder", label: "Projects", value: "My AI Projects", href: "#projects" },
     ],
   },
 
