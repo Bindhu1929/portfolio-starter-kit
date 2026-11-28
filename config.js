@@ -325,59 +325,28 @@ skills: {
   /* ===================================================================
      ===== PROJECTS  (your work — the star of the show) ===============
      ===================================================================
-     "Projects" can be anything you've made or done — paid or personal,
-     big or small. Copy a whole { ... } block to add one. Each block:
-       featured · true makes the card big & wide (use for your best one)
-       title, description · what it is
-       image · a picture path, or "" to show a neutral placeholder
-       tags  · a few short labels (skills, topics — your call)
-       links · buttons on the card. Set a url to "" to hide that button.
-               type can be "demo", "source", or any label you like. */
-  projects: {
-    // Clickable tag filters above your projects. They're built AUTOMATICALLY
-    // from the tags you use below (no list to maintain). They only appear
-    // when you have a few different tags — set to false to hide them.
-    filters: true,
-    intro: "A few things I've worked on",
-    items: [
-      {
-        featured: true,
-        title: "Community Recipe Book",                               // 👉 EDIT
-        description:                                                  // 👉 EDIT
-          "A collaborative cookbook bringing together favourite recipes from friends and neighbours. I gathered the contributions and designed the layout — my proudest little side project.",
-        image: "assets/img/project-1.svg",                           // 👉 EDIT — 1200×750 works well
-        tags: ["Design", "Community", "Writing"],                    // 👉 EDIT
-        links: [
-          { type: "demo",   label: "Take a look", url: "https://example.com" },             // 👉 EDIT
-          { type: "source", label: "Details",     url: "https://example.com" },             // 👉 EDIT
-        ],
-      },
-      {
-        featured: false,
-        title: "Personal Blog",
-        description:
-          "A small blog where I write about what I'm learning. A nice way to keep track of ideas and share them with others.",
-        image: "assets/img/project-2.svg",
-        tags: ["Writing", "Web"],
-        links: [
-          { type: "demo",   label: "Read it", url: "https://example.com" },
-          { type: "source", label: "Source",  url: "" },   // empty url = button hidden
-        ],
-      },
-      {
-        featured: false,
-        title: "Photography Series",
-        description:
-          "A year-long personal project documenting my city, one photo a week. It taught me patience and a good eye for light.",
-        image: "assets/img/project-3.svg",
-        tags: ["Photography", "Personal"],
-        links: [
-          { type: "demo",   label: "View gallery", url: "https://example.com" },
-          { type: "source", label: "Source",       url: "" },
-        ],
-      },
-    ],
-  },
+     
+projects: {
+  filters: true,
+  intro: "Projects and practical work",
+  items: [
+    {
+      featured: true,
+      title: "Sales Performance Analysis (January–June)",
+      description:
+        "A sales data analysis project studying the monthly sales performance of a small online retail business from January to June. The analysis identified sales trends, compared monthly performance, and highlighted key insights. Sales increased from ₹40,000 in January to ₹52,000 in June, representing 30% growth.",
+      image: "",
+      tags: [
+        "Data Analysis",
+        "Sales Analysis",
+        "AI Fluency",
+        "Problem Solving"
+      ],
+      links: [],
+    },
+  ],
+},
+
 
   /* ===================================================================
      ===== GALLERY  (a photo grid) — safe to delete ===================
