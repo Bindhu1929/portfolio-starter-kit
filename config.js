@@ -143,19 +143,21 @@ tagline:
        • To REORDER sections:  move a whole line up or down
        • To RENAME a nav link: change the "nav" text
      The "id" must stay the same (the code matches content to it). */
-  sections: [
-    { id: "about",        nav: "About",        show: true  },
-    { id: "now",          nav: "Now",          show: true  },  // safe to delete
-    { id: "stats",        nav: "Highlights",   show: false },  // safe to delete · "by the numbers" — set true to show
-    { id: "experience",   nav: "Experience",   show: true  },
-    { id: "education",    nav: "Education",     show: true  },
-    { id: "skills",       nav: "Skills",       show: true  },
-    { id: "projects",     nav: "Projects",     show: true  },
-    { id: "gallery",      nav: "Gallery",      show: true  },  // safe to delete · photo grid
-    { id: "writing",      nav: "Writing",      show: true  },  // safe to delete
-    { id: "testimonials", nav: "References",   show: true  },  // safe to delete
-    { id: "contact",      nav: "Contact",      show: true  },
-  ],
+  
+sections: [
+  { id: "about",        nav: "About",        show: true  },
+  { id: "now",          nav: "Now",           show: true  },
+  { id: "stats",        nav: "Highlights",    show: false },
+  { id: "experience",   nav: "Experience",    show: true  },
+  { id: "education",    nav: "Education",     show: true  },
+  { id: "skills",       nav: "Skills",        show: true  },
+  { id: "projects",     nav: "Projects",      show: true  },
+  { id: "gallery",      nav: "Gallery",       show: false },
+  { id: "writing",      nav: "Writing",       show: false },
+  { id: "testimonials", nav: "References",    show: false },
+  { id: "contact",      nav: "Contact",       show: true  },
+],
+
 
   /* ===================================================================
      ===== ABOUT ======================================================
