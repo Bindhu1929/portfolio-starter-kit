@@ -255,25 +255,23 @@ experience: {
   /* ===================================================================
      ===== EDUCATION  (same timeline pattern, simpler) ================
      =================================================================== */
-  education: {
-    intro: "Where I studied",
-    items: [
-      {
-        title: "Bachelor's Degree",         // 👉 EDIT
-        org: "City University",             // 👉 EDIT
-        dates: "2015 — 2019",               // 👉 EDIT
-        logo: "",
-        bullets: ["Studied a subject I loved and made friends for life."],
-      },
-      {
-        title: "Online Certificate",
-        org: "An Online Academy",
-        dates: "2021",
-        logo: "",
-        bullets: [],
-      },
-    ],
-  },
+
+education: {
+  intro: "My academic background",
+  items: [
+    {
+      title: "Bachelor of Technology (B.Tech.)",
+      org: "Mohan Babu University, Tirupati",
+      dates: "Currently Pursuing — 7th Semester",
+      logo: "",
+      bullets: [
+        "Specialization: Artificial Intelligence and Machine Learning.",
+        "Developing knowledge in programming, AI concepts, machine learning, and problem-solving."
+      ],
+    },
+  ],
+},
+
 
   /* ===================================================================
      ===== SKILLS / TOOLKIT  (grouped tags) ===========================
